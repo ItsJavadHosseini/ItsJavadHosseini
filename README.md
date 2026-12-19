@@ -2,7 +2,7 @@
 
 # Mohammad Javad Hosseini
 
-<!-- ═══════════════════════ HERO ═══════════════════════ -->
+<!-- ==================== HERO ==================== -->
 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050816,35:172554,70:312e81,100:0891b2&text=Mohammad%20Javad%20Hosseini&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20INTELLIGENT%20SYSTEMS&descSize=17&descAlignY=58&animation=twinkling" alt="Animated profile header"/>
@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ItsJavadHosseini&label=PROFILE%20VIEWS&color=7c3aed&style=for-the-badge" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/ItsJavadHosseini?label=FOLLOWERS&style=for-the-badge&color=0891b2" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/ItsJavadHosseini?label=TOTAL%20STARS&style=for-the-badge&color=7c3aed" alt="GitHub stars"/>
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 
 ---
 
-<!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+<!-- ==================== ABOUT ==================== -->
 
 <h2 align="center">◈ ABOUT ME ◈</h2>
 
@@ -40,7 +40,9 @@ I'm an **AI Engineer** interested in building intelligent applications through t
 
 I approach AI engineering as an end-to-end process:
 
-**Problem Understanding → Data → Modeling → Evaluation → Architecture → Deployment**
+<p align="center">
+  <b>Problem Understanding → Data → Modeling → Evaluation → Architecture → Deployment</b>
+</p>
 
 I enjoy exploring how individual components — models, APIs, databases, retrieval systems, and application logic — work together to create reliable and useful systems.
 
@@ -60,7 +62,7 @@ Beyond engineering, I trade index markets and have received payouts from proprie
 
 ---
 
-<!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+<!-- ==================== PROJECTS ==================== -->
 
 <h2 align="center">◈ FEATURED PROJECTS ◈</h2>
 
@@ -75,9 +77,9 @@ Beyond engineering, I trade index markets and have received payouts from proprie
 <h3 align="center">01 / COMPUTER VISION</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ResNet-2563EB?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/ViT-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/ResNet-2563EB?style=for-the-badge" alt="ResNet"/>
+  <img src="https://img.shields.io/badge/ViT-7C3AED?style=for-the-badge" alt="Vision Transformer"/>
 </p>
 
 **Traffic Vehicle Classification**
@@ -94,7 +96,7 @@ An experimental computer vision pipeline for traffic vehicle recognition, explor
 
 <p align="center">
   <a href="https://github.com/ItsJavadHosseini/Traffic-Vehicle-Classification">
-    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore Traffic Vehicle Classification"/>
   </a>
 </p>
 
@@ -104,9 +106,9 @@ An experimental computer vision pipeline for traffic vehicle recognition, explor
 <h3 align="center">02 / NLP ENGINEERING</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BERT-0D9488?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/BERT-0D9488?style=for-the-badge" alt="BERT"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
 </p>
 
 **Persian NLP Pipeline**
@@ -122,7 +124,7 @@ An end-to-end Persian review analysis application integrating transformer-based 
 
 <p align="center">
   <a href="https://github.com/ItsJavadHosseini/persian-nlp-pipeline">
-    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0D9488?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0D9488?style=for-the-badge&logo=github&logoColor=white" alt="Explore Persian NLP Pipeline"/>
   </a>
 </p>
 
@@ -135,9 +137,9 @@ An end-to-end Persian review analysis application integrating transformer-based 
 <h3 align="center">03 / GENERATIVE AI</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" alt="Qdrant"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph"/>
 </p>
 
 **Scientific Research Assistant**
@@ -155,7 +157,7 @@ A retrieval-augmented assistant designed to search scientific literature and gen
 
 <p align="center">
   <a href="https://github.com/ItsJavadHosseini/Scientific-Research-Assistant">
-    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore Scientific Research Assistant"/>
   </a>
 </p>
 
@@ -165,8 +167,8 @@ A retrieval-augmented assistant designed to search scientific literature and gen
 <h3 align="center">04 / MACHINE LEARNING</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Ensemble%20Learning-F59E0B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ensemble%20Learning-F59E0B?style=for-the-badge" alt="Ensemble Learning"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
 </p>
 
 **Credit Card Fraud Detection**
@@ -182,7 +184,7 @@ An experimental heterogeneous stacking approach for imbalanced financial transac
 
 <p align="center">
   <a href="https://github.com/ItsJavadHosseini/ai-mini-project01">
-    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-F59E0B?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Explore Credit Card Fraud Detection"/>
   </a>
 </p>
 
@@ -192,7 +194,7 @@ An experimental heterogeneous stacking approach for imbalanced financial transac
 
 ---
 
-<!-- ═══════════════════════ TECHNOLOGY STACK ═══════════════════════ -->
+<!-- ==================== TECHNOLOGY STACK ==================== -->
 
 <h2 align="center">◈ TECHNOLOGY ECOSYSTEM ◈</h2>
 
@@ -201,11 +203,11 @@ An experimental heterogeneous stacking approach for imbalanced financial transac
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MACHINE%20LEARNING-Modeling%20%26%20Evaluation-2563eb?style=flat-square"/>
-  <img src="https://img.shields.io/badge/COMPUTER%20VISION-CNN%20%26%20ViT-0891b2?style=flat-square"/>
-  <img src="https://img.shields.io/badge/NLP-Transformers-0d9488?style=flat-square"/>
-  <img src="https://img.shields.io/badge/GENERATIVE%20AI-RAG%20%26%20LLM-7c3aed?style=flat-square"/>
-  <img src="https://img.shields.io/badge/BACKEND-APIs%20%26%20Integration-f59e0b?style=flat-square"/>
+  <img src="https://img.shields.io/badge/MACHINE%20LEARNING-Modeling%20%26%20Evaluation-2563eb?style=flat-square" alt="Machine Learning"/>
+  <img src="https://img.shields.io/badge/COMPUTER%20VISION-CNN%20%26%20ViT-0891b2?style=flat-square" alt="Computer Vision"/>
+  <img src="https://img.shields.io/badge/NLP-Transformers-0d9488?style=flat-square" alt="NLP"/>
+  <img src="https://img.shields.io/badge/GENERATIVE%20AI-RAG%20%26%20LLM-7c3aed?style=flat-square" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/BACKEND-APIs%20%26%20Integration-f59e0b?style=flat-square" alt="Backend Engineering"/>
 </p>
 
 | Domain | Technologies & Concepts |
@@ -221,7 +223,7 @@ An experimental heterogeneous stacking approach for imbalanced financial transac
 
 ---
 
-<!-- ═══════════════════════ ENGINEERING MINDSET ═══════════════════════ -->
+<!-- ==================== ENGINEERING MINDSET ==================== -->
 
 <h2 align="center">◈ ENGINEERING MINDSET ◈</h2>
 
@@ -259,7 +261,7 @@ Working with probability, uncertainty, risk, and measurable decision-making.
 
 ---
 
-<!-- ═══════════════════════ CURRENT EXPLORATION ═══════════════════════ -->
+<!-- ==================== CURRENT EXPLORATION ==================== -->
 
 <h2 align="center">◈ CURRENT EXPLORATION ◈</h2>
 
@@ -273,11 +275,15 @@ My focus is not just on using LLMs, but on understanding how to engineer reliabl
 
 **Research workspace:**
 
-<a href="https://github.com/ItsJavadHosseini/ai-agent-research">AI Agent Research ↗</a>
+<p align="center">
+  <a href="https://github.com/ItsJavadHosseini/ai-agent-research">
+    <img src="https://img.shields.io/badge/AI%20AGENT%20RESEARCH-Explore%20Workspace-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="AI Agent Research"/>
+  </a>
+</p>
 
 ---
 
-<!-- ═══════════════════════ GITHUB ANALYTICS ═══════════════════════ -->
+<!-- ==================== GITHUB ANALYTICS ==================== -->
 
 <h2 align="center">◈ GITHUB ACTIVITY ◈</h2>
 
@@ -296,7 +302,7 @@ My focus is not just on using LLMs, but on understanding how to engineer reliabl
 
 ---
 
-<!-- ═══════════════════════ CONNECT ═══════════════════════ -->
+<!-- ==================== CONNECT ==================== -->
 
 <h2 align="center">◈ CONNECT ◈</h2>
 
